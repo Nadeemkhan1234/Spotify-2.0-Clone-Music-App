@@ -67,6 +67,6 @@ Once the server starts, open your web browser and go to http://localhost:3000 to
 
 *Music Player*
 ![Image](https://github.com/user-attachments/assets/3b044736-6779-4176-a617-c968af016973) 
-s
+Nadeem
 ---
 
